@@ -1,0 +1,21 @@
+#Git Users...Shell Scripting 
+
+Create an EC2 Instance
+connect and do the following steps:
+ubuntu@ip-172-31-41-169:~$ 
+ubuntu@ip-172-31-41-169:~$ 
+ubuntu@ip-172-31-41-169:~$ git clone https://github.com/iam-veeramalla/shell-scripting-projects
+Cloning into 'shell-scripting-projects'...
+remote: Enumerating objects: 41, done.
+remote: Counting objects: 100% (19/19), done.
+remote: Compressing objects: 100% (11/11), done.
+remote: Total 41 (delta 12), reused 8 (delta 8), pack-reused 22 (from 1)
+Receiving objects: 100% (41/41), 8.82 KiB | 1.26 MiB/s, done.
+Resolving deltas: 100% (14/14), done.
+ubuntu@ip-172-31-41-169:~$ ls
+shell-scripting-projects
+ubuntu@ip-172-31-41-169:~$ cd shell-scripting-projects
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects$ ls
+README.md  aws-event-triggering  github-api
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects$ cd github-api
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
