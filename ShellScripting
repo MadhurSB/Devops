@@ -19,3 +19,40 @@ ubuntu@ip-172-31-41-169:~/shell-scripting-projects$ ls
 README.md  aws-event-triggering  github-api
 ubuntu@ip-172-31-41-169:~/shell-scripting-projects$ cd github-api
 ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ ls
+list-users.sh
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ export username="MadhurSB"
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ ./list-users.sh devops-by-examples Python
+-bash: ./list-users.sh: Permission denied
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ chmod 777 list-users.sh
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ ./list-users.sh devops-by-examples Python
+Listing users with read access to devops-by-examples/Python...
+jq: error (at <stdin>:5): Cannot index string with string "permissions"
+No users with read access found for devops-by-examples/Python.
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ sudo apt install jq -y
+jq is already the newest version (1.8.1-4ubuntu1).
+jq set to manually installed.
+Summary:                    
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+ubuntu@ip-172-31-41-169:~/shell-scripting-projects/github-api$ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
